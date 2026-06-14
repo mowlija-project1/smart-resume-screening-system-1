@@ -1,0 +1,89 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #f8fafc
+    );
+    min-height:100vh;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.hero-section{
+    margin-bottom:50px;
+}
+
+.logo-circle{
+    width:90px;
+    height:90px;
+    margin:auto;
+    background:#2563eb;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:40px;
+    margin-bottom:20px;
+    box-shadow:0 10px 30px rgba(37,99,235,.3);
+}
+
+.main-title{
+    font-size:3rem;
+    font-weight:800;
+    color:#1e293b;
+}
+
+.subtitle{
+    color:#64748b;
+    font-size:1.1rem;
+}
+
+.dashboard-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+}
+
+.dashboard-card i{
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.upload-card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.upload-card h2{
+    margin-bottom:25px;
+    color:#1e293b;
+}
+
+.custom-input{
+    border-radius:12px;
+    padding:12px;
+}
+
+.btn-custom{
+    border-radius:12px;
+    padding:12px 24px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#2563eb;
+}
+
+.btn-success{
+    background:#16a34a;
+}
